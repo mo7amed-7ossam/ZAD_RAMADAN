@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>زاد - ورد المحاسبة الرمضاني</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            -webkit-tap-highlight-color: transparent;
+            /* هوية زاد المستوحاة من الشعار */
+            --zad-brown: #412115;
+            --zad-orange: #c36d28;
+            --zad-gold: #fcd34d;
+            --zad-bg: #faf9f6;
+        }
+        body {
+            font-family: 'Noto Sans Arabic', sans-serif;
+            background-color: var(--zad-bg);
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l-5 10-10 5 10 5 5 10 5-10 10-5-10-5-5-10z' fill='%23c36d28' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            line-height: 1.6;
+            color: var(--zad-brown);
+        }
+        .dhikr-font {
+            font-family: 'Cairo', sans-serif;
+            text-rendering: optimizeLegibility;
+            line-height: 1.8;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        @keyframes drift {
+            from { transform: translateY(0); }
+            to { transform: translateY(-10px); }
+        }
+        .lantern-animation {
+            animation: drift 3s ease-in-out infinite alternate;
+        }
+        @keyframes icon-bounce {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-4px) scale(1.05); }
+        }
+        @keyframes icon-glow {
+            0%, 100% { filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.3)); }
+            50% { filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.7)); }
+        }
+        .animate-prayer-complete {
+            animation: icon-bounce 2s ease-in-out infinite, icon-glow 2s ease-in-out infinite;
+        }
+        .brand-shadow {
+            box-shadow: 0 10px 30px -10px rgba(65, 33, 21, 0.1);
+        }
+        .ramadan-glow {
+            box-shadow: 0 0 20px rgba(195, 109, 40, 0.2);
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.574.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
